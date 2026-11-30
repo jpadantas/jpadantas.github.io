@@ -19,7 +19,9 @@ jobs:
           # Settings and exclusions are configured in lychee.toml and .lycheeignore
           args: >-
             --config lychee.toml
+            --root-dir .
             --verbose
             --no-progress
             ./*.html
-          fail: false
+            ./publications/*/index.html
+          fail: true

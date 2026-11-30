@@ -434,11 +434,13 @@ def main():
     pub_html = replace_region(pub_html, 'itemlist', render_item_list(pubs))
     write('publications.html', pub_html)
 
-    for page, (active, prefix) in chrome.PAGES.items():  # hand-written pages: shared header/footer, images
+    css_ver = css_version()
+    for page, (active, prefix) in chrome.PAGES.items():  # hand-written pages: shared header/footer, images, css hash
         path = os.path.join(ROOT, page)
         with open(path, encoding='utf-8', newline='') as f:  # keep the page's own line endings
             original = f.read()
         updated = chrome.apply(original, active, prefix)
+        updated = re.sub(r'href="(/?css/style\.css)(?:\?v=[0-9a-f]+)?"', rf'href="\1?v={css_ver}"', updated)
         if page == 'awards.html':
             nl = '\r\n' if '\r\n' in updated else '\n'
             updated = replace_region(updated, 'awards', awards.sections_html().replace('\n', nl))
