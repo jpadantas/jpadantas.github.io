@@ -283,7 +283,12 @@
           "venue": "Best M.Sc. Dissertation and Ph.D. Thesis Contest in Robotics (CTDR), Brazilian Robotics Symposium (SBR), 2026",
           "thumbnail": "img/dantas2026integrating.png",
           "thumbnail_alt": "Preview of paper: Integrating Simulation and Machine Learning for Autonomous Aerial Combat Agents",
-          "links": []
+          "links": [
+            {
+              "type": "arxiv",
+              "url": "https://arxiv.org/abs/2611.35490"
+            }
+          ]
         },
         {
           "id": "nunes2026haltsim",
