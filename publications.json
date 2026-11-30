@@ -38,6 +38,30 @@
           ]
         },
         {
+          "id": "dantas2025asasimaas",
+          "venue": "Spectrum: The Journal of Operational Applications in Defense Areas, 2025",
+          "thumbnail": "img/dantas2025asasimaas.png",
+          "thumbnail_alt": "Preview of paper: ASA-SimaaS: Advancing Digital Transformation through Simulation Services in the Brazilian Air Force",
+          "links": [
+            {
+              "type": "slides",
+              "url": "files/dantas2025asasimaas_slides.pdf"
+            },
+            {
+              "type": "publisher",
+              "url": "https://doi.org/10.55972/spectrum.v26i1.419"
+            },
+            {
+              "type": "video",
+              "url": "https://www.youtube.com/watch?v=Pv4BvCNwkas"
+            },
+            {
+              "type": "arxiv",
+              "url": "https://arxiv.org/abs/2309.08680"
+            }
+          ]
+        },
+        {
           "id": "silva2025asafg",
           "venue": "IEEE Access, 2025",
           "thumbnail": "img/silva2025asafg.png",
@@ -107,30 +131,6 @@
           ]
         },
         {
-          "id": "dantas2025asasimaas",
-          "venue": "Spectrum: The Journal of Operational Applications in Defense Areas, 2025",
-          "thumbnail": "img/dantas2025asasimaas.png",
-          "thumbnail_alt": "Preview of paper: ASA-SimaaS: Advancing Digital Transformation through Simulation Services in the Brazilian Air Force",
-          "links": [
-            {
-              "type": "slides",
-              "url": "files/dantas2025asasimaas_slides.pdf"
-            },
-            {
-              "type": "publisher",
-              "url": "https://doi.org/10.55972/spectrum.v26i1.419"
-            },
-            {
-              "type": "video",
-              "url": "https://www.youtube.com/watch?v=Pv4BvCNwkas"
-            },
-            {
-              "type": "arxiv",
-              "url": "https://arxiv.org/abs/2309.08680"
-            }
-          ]
-        },
-        {
           "id": "murca2025open",
           "venue": "Journal of Open Aviation Science, 2025",
           "thumbnail": "img/murca2025open.png",
@@ -163,6 +163,22 @@
           ]
         },
         {
+          "id": "viscardi2024advanced",
+          "venue": "Spectrum: The Journal of Operational Applications in Defense Areas, 2024",
+          "thumbnail": "img/viscardi2024advanced.png",
+          "thumbnail_alt": "Preview of paper: Advanced Defensive Tactics: Integrating Simulation and Machine Learning in Aerial Warfare",
+          "links": [
+            {
+              "type": "publisher",
+              "url": "https://doi.org/10.55972/spectrum.v25i1.403"
+            },
+            {
+              "type": "video",
+              "url": "https://www.youtube.com/watch?v=CSMWbbBJ9TM"
+            }
+          ]
+        },
+        {
           "id": "navarro2024sorts",
           "venue": "IEEE Robotics and Automation Letters, 2024",
           "thumbnail": "img/navarro2024sorts.png",
@@ -187,22 +203,6 @@
             {
               "type": "arxiv",
               "url": "https://arxiv.org/abs/2309.13144"
-            }
-          ]
-        },
-        {
-          "id": "viscardi2024advanced",
-          "venue": "Spectrum: The Journal of Operational Applications in Defense Areas, 2024",
-          "thumbnail": "img/viscardi2024advanced.png",
-          "thumbnail_alt": "Preview of paper: Advanced Defensive Tactics: Integrating Simulation and Machine Learning in Aerial Warfare",
-          "links": [
-            {
-              "type": "publisher",
-              "url": "https://doi.org/10.55972/spectrum.v25i1.403"
-            },
-            {
-              "type": "video",
-              "url": "https://www.youtube.com/watch?v=CSMWbbBJ9TM"
             }
           ]
         },
@@ -371,6 +371,30 @@
           ]
         },
         {
+          "id": "dantas2025asa",
+          "venue": "Computational Science and Computational Intelligence (CSCI), 2025",
+          "thumbnail": "img/dantas2025asa.png",
+          "thumbnail_alt": "Preview of paper: ASA: A Simulation Environment for Evaluating Military Operational Scenarios",
+          "links": [
+            {
+              "type": "slides",
+              "url": "files/dantas2025asa_slides.pdf"
+            },
+            {
+              "type": "publisher",
+              "url": "https://doi.org/10.1007/978-3-031-99586-6_17"
+            },
+            {
+              "type": "video",
+              "url": "https://youtu.be/uZ7jZkOMyfA"
+            },
+            {
+              "type": "arxiv",
+              "url": "https://arxiv.org/abs/2207.12084"
+            }
+          ]
+        },
+        {
           "id": "araujo2025analise",
           "venue": "Simpósio de Aplicações Operacionais em Áreas de Defesa (SIGE), 2025",
           "thumbnail": "img/araujo2025analise.png",
@@ -430,50 +454,6 @@
           ]
         },
         {
-          "id": "dantas2025asa",
-          "venue": "Computational Science and Computational Intelligence (CSCI), 2025",
-          "thumbnail": "img/dantas2025asa.png",
-          "thumbnail_alt": "Preview of paper: ASA: A Simulation Environment for Evaluating Military Operational Scenarios",
-          "links": [
-            {
-              "type": "slides",
-              "url": "files/dantas2025asa_slides.pdf"
-            },
-            {
-              "type": "publisher",
-              "url": "https://doi.org/10.1007/978-3-031-99586-6_17"
-            },
-            {
-              "type": "video",
-              "url": "https://youtu.be/uZ7jZkOMyfA"
-            },
-            {
-              "type": "arxiv",
-              "url": "https://arxiv.org/abs/2207.12084"
-            }
-          ]
-        },
-        {
-          "id": "dantas2024asapy",
-          "venue": "Conference on Principles of Advanced Discrete Simulation (PADS), 2024",
-          "thumbnail": "img/dantas2024asapy.png",
-          "thumbnail_alt": "Preview of paper: AsaPy: A Python Library for Aerospace Simulation Analysis",
-          "links": [
-            {
-              "type": "slides",
-              "url": "files/dantas2024asapy_slides.pdf"
-            },
-            {
-              "type": "publisher",
-              "url": "https://dl.acm.org/doi/abs/10.1145/3615979.3656063"
-            },
-            {
-              "type": "arxiv",
-              "url": "https://arxiv.org/abs/2310.00001"
-            }
-          ]
-        },
-        {
           "id": "dantas2024autonomous",
           "venue": "Winter Simulation Conference (WSC), PhD Colloquium, 2024",
           "thumbnail": "img/dantas2024autonomous.jpg",
@@ -494,6 +474,47 @@
             {
               "type": "github",
               "url": "https://github.com/jpadantas/pop-up_attack"
+            }
+          ]
+        },
+        {
+          "id": "lima2024aprendizado",
+          "venue": "Congresso Acadêmico sobre Defesa Nacional (CADN), 2024",
+          "thumbnail": "img/lima2024aprendizado.jpg",
+          "thumbnail_alt": "Preview of paper: Aprendizado de Máquina para Otimização de Resultados em Simulações de Defesa Aeroespacial",
+          "language": "pt",
+          "links": [
+            {
+              "type": "slides",
+              "url": "files/lima2024aprendizado_slides.pdf"
+            },
+            {
+              "type": "publisher",
+              "url": "https://doi.org/10.5281/zenodo.13334319"
+            },
+            {
+              "type": "researchgate",
+              "url": "https://www.researchgate.net/publication/383697123_Aprendizado_de_Maquina_para_a_Otimizacao_da_Obtencao_de_Resultados_em_Simulacoes_de_Defesa_Aeroespacial"
+            }
+          ]
+        },
+        {
+          "id": "dantas2024asapy",
+          "venue": "Conference on Principles of Advanced Discrete Simulation (PADS), 2024",
+          "thumbnail": "img/dantas2024asapy.png",
+          "thumbnail_alt": "Preview of paper: AsaPy: A Python Library for Aerospace Simulation Analysis",
+          "links": [
+            {
+              "type": "slides",
+              "url": "files/dantas2024asapy_slides.pdf"
+            },
+            {
+              "type": "publisher",
+              "url": "https://dl.acm.org/doi/abs/10.1145/3615979.3656063"
+            },
+            {
+              "type": "arxiv",
+              "url": "https://arxiv.org/abs/2310.00001"
             }
           ]
         },
@@ -522,27 +543,6 @@
             {
               "type": "github",
               "url": "https://github.com/jpadantas/social-navigation-metrics"
-            }
-          ]
-        },
-        {
-          "id": "lima2024aprendizado",
-          "venue": "Congresso Acadêmico sobre Defesa Nacional (CADN), 2024",
-          "thumbnail": "img/lima2024aprendizado.jpg",
-          "thumbnail_alt": "Preview of paper: Aprendizado de Máquina para Otimização de Resultados em Simulações de Defesa Aeroespacial",
-          "language": "pt",
-          "links": [
-            {
-              "type": "slides",
-              "url": "files/lima2024aprendizado_slides.pdf"
-            },
-            {
-              "type": "publisher",
-              "url": "https://doi.org/10.5281/zenodo.13334319"
-            },
-            {
-              "type": "researchgate",
-              "url": "https://www.researchgate.net/publication/383697123_Aprendizado_de_Maquina_para_a_Otimizacao_da_Obtencao_de_Resultados_em_Simulacoes_de_Defesa_Aeroespacial"
             }
           ]
         },
@@ -656,6 +656,30 @@
           ]
         },
         {
+          "id": "dantas2021enhanced",
+          "venue": "National Meeting on Artificial and Computational Intelligence (ENIAC), 2021",
+          "thumbnail": "img/dantas2021enhanced.png",
+          "thumbnail_alt": "ENIAC paper",
+          "links": [
+            {
+              "type": "slides",
+              "url": "files/dantas2021enhanced_slides.pdf"
+            },
+            {
+              "type": "publisher",
+              "url": "https://sol.sbc.org.br/index.php/eniac/article/view/18428"
+            },
+            {
+              "type": "arxiv",
+              "url": "https://arxiv.org/abs/2201.07208"
+            },
+            {
+              "type": "github",
+              "url": "https://github.com/jpadantas/kddbr-2021"
+            }
+          ]
+        },
+        {
           "id": "dantas2021weapon",
           "venue": "Brazilian Conference on Intelligent Systems (BRACIS), 2021",
           "thumbnail": "img/dantas2021weapon.png",
@@ -708,30 +732,6 @@
             {
               "type": "github",
               "url": "https://github.com/jpadantas/lars2021"
-            }
-          ]
-        },
-        {
-          "id": "dantas2021enhanced",
-          "venue": "National Meeting on Artificial and Computational Intelligence (ENIAC), 2021",
-          "thumbnail": "img/dantas2021enhanced.png",
-          "thumbnail_alt": "ENIAC paper",
-          "links": [
-            {
-              "type": "slides",
-              "url": "files/dantas2021enhanced_slides.pdf"
-            },
-            {
-              "type": "publisher",
-              "url": "https://sol.sbc.org.br/index.php/eniac/article/view/18428"
-            },
-            {
-              "type": "arxiv",
-              "url": "https://arxiv.org/abs/2201.07208"
-            },
-            {
-              "type": "github",
-              "url": "https://github.com/jpadantas/kddbr-2021"
             }
           ]
         },
