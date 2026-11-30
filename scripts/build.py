@@ -226,7 +226,7 @@ def json_ld(p):
         'headline': f['title'],
         'name': f['title'],
         'author': [{'@type': 'Person', 'name': f'{g} {fam}'.strip(),
-                    **({'url': SITE} if is_me(fam, g) else {})} for fam, g in p['authors']],
+                    **({'@id': f'{SITE}/#person', 'url': f'{SITE}/'} if is_me(fam, g) else {})} for fam, g in p['authors']],
         'datePublished': f'{year}-{month:02d}' if month else year,
         'abstract': p['abstract'],
         'inLanguage': p.get('language', 'en'),
@@ -396,7 +396,7 @@ def render_sitemap(pubs):
         rows.append((f'{SITE}/{path}', lastmod, priority))
     for p in pubs:
         pid = p['id']
-        lastmod = git_date(f'bib/{pid}.bib', f'abstract/{pid}.txt', f'files/{pid}.pdf', 'publications.json')
+        lastmod = git_date(f'bib/{pid}.bib', f'abstract/{pid}.txt', f'files/{pid}.pdf')
         rows.append((page_url(p), lastmod, '0.80'))
     urls = '\n'.join(f'  <url>\n    <loc>{loc}</loc>\n    <lastmod>{lastmod}</lastmod>\n'
                      f'    <priority>{priority}</priority>\n  </url>' for loc, lastmod, priority in rows)

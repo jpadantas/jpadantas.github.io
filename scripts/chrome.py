@@ -67,8 +67,10 @@ def header(active, prefix, indent=''):
 
 def footer(indent=''):
     i = indent
-    links = [f'{i}        <a href="{url}" aria-label="{label}" title="{label}"><i class="{icon}"></i></a>'
-             for label, url, icon in PROFILES]
+    links = []
+    for label, url, icon in PROFILES:
+        rel = ' rel="me"' if url.startswith('https://') else ''
+        links.append(f'{i}        <a href="{url}"{rel} aria-label="{label}" title="{label}"><i class="{icon}"></i></a>')
     return '\n'.join([
         f'{i}<footer class="site-footer">',
         f'{i}    <div class="footer-icons">',

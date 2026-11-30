@@ -16,7 +16,7 @@
     <meta property="og:description"
         content="Research Engineer at the Institute for Advanced Studies (IEAv), Brazilian Air Force." />
     <meta property="og:image" content="https://www.joaopadantas.com/img/joaopadantas.png" />
-    <meta property="og:url" content="https://www.joaopadantas.com" />
+    <meta property="og:url" content="https://www.joaopadantas.com/" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Joao P. A. Dantas" />
@@ -26,35 +26,55 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "@id": "https://www.joaopadantas.com/#person",
-        "name": "Joao P. A. Dantas",
-        "alternateName": ["João Paulo de Andrade Dantas", "Joao Dantas", "J. P. A. Dantas"],
-        "url": "https://www.joaopadantas.com/",
-        "image": "https://www.joaopadantas.com/img/joaopadantas.png",
-        "jobTitle": "Research Engineer",
-        "worksFor": {
-            "@type": "ResearchOrganization",
-            "name": "Institute for Advanced Studies (IEAv)",
-            "url": "https://ieav.dcta.mil.br/",
-            "parentOrganization": {"@type": "GovernmentOrganization", "name": "Brazilian Air Force (FAB)"}
-        },
-        "alumniOf": [
-            {"@type": "CollegeOrUniversity", "name": "Aeronautics Institute of Technology (ITA)", "url": "https://www.ita.br/"},
-            {"@type": "CollegeOrUniversity", "name": "Stony Brook University", "url": "https://www.stonybrook.edu/"},
-            {"@type": "CollegeOrUniversity", "name": "Carnegie Mellon University", "url": "https://www.cmu.edu/"}
-        ],
-        "knowsAbout": ["Artificial Intelligence", "Machine Learning", "Reinforcement Learning", "Air Combat Simulation",
-            "Aerospace Simulation", "Autonomous Systems", "Robotics", "Decision Support Systems"],
-        "sameAs": [
-            "https://scholar.google.com/citations?user=RjeTT9cAAAAJ",
-            "https://orcid.org/0000-0003-0300-8027",
-            "https://www.researchgate.net/profile/Joao-Dantas-17",
-            "https://www.linkedin.com/in/jpdantas/",
-            "https://github.com/jpadantas",
-            "https://www.scopus.com/authid/detail.uri?authorId=57345793200",
-            "https://www.webofscience.com/wos/author/record/KBD-3442-2024",
-            "https://lattes.cnpq.br/3402961044482021"
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://www.joaopadantas.com/#website",
+                "url": "https://www.joaopadantas.com/",
+                "name": "Joao P. A. Dantas",
+                "inLanguage": "en",
+                "author": { "@id": "https://www.joaopadantas.com/#person" }
+            },
+            {
+                "@type": "ProfilePage",
+                "@id": "https://www.joaopadantas.com/#profilepage",
+                "url": "https://www.joaopadantas.com/",
+                "name": "Joao P. A. Dantas",
+                "isPartOf": { "@id": "https://www.joaopadantas.com/#website" },
+                "mainEntity": { "@id": "https://www.joaopadantas.com/#person" }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.joaopadantas.com/#person",
+                "name": "Joao P. A. Dantas",
+                "alternateName": ["João P. A. Dantas", "João Paulo de Andrade Dantas", "Joao Dantas", "J. P. A. Dantas"],
+                "url": "https://www.joaopadantas.com/",
+                "image": "https://www.joaopadantas.com/img/joaopadantas.png",
+                "jobTitle": "Research Engineer",
+                "worksFor": {
+                    "@type": "ResearchOrganization",
+                    "name": "Institute for Advanced Studies (IEAv)",
+                    "url": "https://ieav.dcta.mil.br/",
+                    "parentOrganization": {"@type": "GovernmentOrganization", "name": "Brazilian Air Force (FAB)"}
+                },
+                "alumniOf": [
+                    {"@type": "CollegeOrUniversity", "name": "Aeronautics Institute of Technology (ITA)", "url": "https://www.ita.br/"},
+                    {"@type": "CollegeOrUniversity", "name": "Stony Brook University", "url": "https://www.stonybrook.edu/"},
+                    {"@type": "CollegeOrUniversity", "name": "Carnegie Mellon University", "url": "https://www.cmu.edu/"}
+                ],
+                "knowsAbout": ["Artificial Intelligence", "Machine Learning", "Reinforcement Learning", "Air Combat Simulation",
+                    "Aerospace Simulation", "Autonomous Systems", "Robotics", "Decision Support Systems"],
+                "sameAs": [
+                    "https://scholar.google.com/citations?user=RjeTT9cAAAAJ",
+                    "https://orcid.org/0000-0003-0300-8027",
+                    "https://www.researchgate.net/profile/Joao-Dantas-17",
+                    "https://www.linkedin.com/in/jpdantas/",
+                    "https://github.com/jpadantas",
+                    "https://www.scopus.com/authid/detail.uri?authorId=57345793200",
+                    "https://www.webofscience.com/wos/author/record/KBD-3442-2024",
+                    "https://lattes.cnpq.br/3402961044482021"
+                ]
+            }
         ]
     }
     </script>
@@ -86,25 +106,6 @@
                 document.head.appendChild(s);
             }, 0);
         });
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Joao P. A. Dantas",
-      "jobTitle": "Research Engineer",
-      "affiliation": {
-        "@type": "EducationalOrganization",
-        "name": "Brazilian Air Force"
-      },
-      "url": "https://www.joaopadantas.com",
-      "image": "https://www.joaopadantas.com/img/joaopadantas.png",
-      "sameAs": [
-        "https://linkedin.com/in/joaopadantas",
-        "https://github.com/jpadantas",
-        "https://scholar.google.com/citations?user=Y70_I4UAAAAJ"
-      ]
-    }
     </script>
 </head>
 
@@ -176,14 +177,14 @@
     <footer class="site-footer">
         <div class="footer-icons">
             <a href="mailto:jpdantas@ita.br" aria-label="Email" title="Email"><i class="fa-solid fa-envelope"></i></a>
-            <a href="https://www.linkedin.com/in/jpdantas/" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://github.com/jpadantas" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
-            <a href="https://scholar.google.com/citations?user=RjeTT9cAAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
-            <a href="https://www.researchgate.net/profile/Joao-Dantas-17" aria-label="ResearchGate" title="ResearchGate"><i class="ai ai-researchgate"></i></a>
-            <a href="https://orcid.org/0000-0003-0300-8027" aria-label="ORCID" title="ORCID"><i class="ai ai-orcid"></i></a>
-            <a href="https://www.webofscience.com/wos/author/record/KBD-3442-2024" aria-label="ResearcherID" title="ResearcherID"><i class="ai ai-researcherid"></i></a>
-            <a href="https://www.scopus.com/authid/detail.uri?authorId=57345793200" aria-label="Scopus" title="Scopus"><i class="ai ai-scopus"></i></a>
-            <a href="https://lattes.cnpq.br/3402961044482021" aria-label="Lattes CV" title="Lattes CV"><i class="ai ai-lattes"></i></a>
+            <a href="https://www.linkedin.com/in/jpdantas/" rel="me" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/jpadantas" rel="me" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://scholar.google.com/citations?user=RjeTT9cAAAAJ&amp;hl=en" rel="me" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+            <a href="https://www.researchgate.net/profile/Joao-Dantas-17" rel="me" aria-label="ResearchGate" title="ResearchGate"><i class="ai ai-researchgate"></i></a>
+            <a href="https://orcid.org/0000-0003-0300-8027" rel="me" aria-label="ORCID" title="ORCID"><i class="ai ai-orcid"></i></a>
+            <a href="https://www.webofscience.com/wos/author/record/KBD-3442-2024" rel="me" aria-label="ResearcherID" title="ResearcherID"><i class="ai ai-researcherid"></i></a>
+            <a href="https://www.scopus.com/authid/detail.uri?authorId=57345793200" rel="me" aria-label="Scopus" title="Scopus"><i class="ai ai-scopus"></i></a>
+            <a href="https://lattes.cnpq.br/3402961044482021" rel="me" aria-label="Lattes CV" title="Lattes CV"><i class="ai ai-lattes"></i></a>
         </div>
         <p class="copyright">© Joao P. A. Dantas 2026–present</p>
     </footer>
