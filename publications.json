@@ -597,6 +597,12 @@
           "venue": "Conference on Principles of Advanced Discrete Simulation (PADS), PhD Colloquium, 2023",
           "thumbnail": "img/dantas2023autonomous.jpg",
           "thumbnail_alt": "Preview of paper: Autonomous Agent for Beyond Visual Range Air Combat: A Deep Reinforcement Learning Approach",
+          "awards": [
+            {
+              "label": "Best PhD Colloquium Award — PADS 2023",
+              "url": "certificates/2023_PADS_Best_PhD_Colloquium.pdf"
+            }
+          ],
           "links": [
             {
               "type": "slides",
@@ -777,6 +783,16 @@
           "venue": "PhD Thesis, Instituto Tecnológico de Aeronáutica, 2025",
           "thumbnail": "img/dantas2025simulation.png",
           "thumbnail_alt": "PhD thesis",
+          "awards": [
+            {
+              "label": "1st Place — CTDR/SBR 2026",
+              "url": "certificates/2026_CTDR_PhD_Award.pdf"
+            },
+            {
+              "label": "1st Place — Ministry of Defense Doctoral Award 2025",
+              "url": "certificates/2025_MD_PhD_Award.pdf"
+            }
+          ],
           "links": [
             {
               "type": "library",

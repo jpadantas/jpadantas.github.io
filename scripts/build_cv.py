@@ -30,12 +30,36 @@ GROUPS = {
 }
 
 
+SITE = 'https://www.joaopadantas.com'
+PUB_LINK_MACROS = {
+    'publisher': 'doilink',
+    'github': 'ghlink',
+    'arxiv': 'arxivlink',
+    'video': 'videolink',
+}
+
+
+def _abs_url(url):
+    return url if re.match(r'^https?://', url) else f'{SITE}/{url.lstrip("/")}'
+
+
+def _tex_url(url):
+    return url.replace('%', r'\%').replace('#', r'\#')
+
+
+def _tex_text(text):
+    for ch in '&%$#_{}':
+        text = text.replace(ch, '\\' + ch)
+    return text.replace('—', '---').replace('–', '--')
+
+
 def write_groups():
     with open(os.path.join(ROOT, 'publications.json'), encoding='utf-8') as f:
         sections = json.load(f)['sections']
     with open(os.path.join(CV, 'publications.bib'), encoding='utf-8') as f:
         cv_keys = set(re.findall(r'^@\w+\{([^,\s]+),', f.read(), re.M))
-    site_ids = [item['id'] for s in sections for item in s['items']]
+    items_by_id = {item['id']: item for s in sections for item in s['items']}
+    site_ids = list(items_by_id.keys())
     missing = [i for i in site_ids if i not in cv_keys]
     if missing:
         sys.exit(f'cv/publications.bib has no entry for: {missing}')
@@ -51,7 +75,39 @@ def write_groups():
                   f'\\bibliographystyle{name}{{unsrt}}', f'\\bibliography{name}{{publications}}', '']
     with open(os.path.join(CV, 'publication_groups.tex'), 'w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(lines))
-    return [GROUPS[s['kind']][0] for s in sections]
+    return [GROUPS[s['kind']][0] for s in sections], items_by_id
+
+
+def annotate_bbl(name, items_by_id):
+    """Append clickable PDF/DOI/GitHub/arXiv icons and award badges from publications.json to <name>.bbl."""
+    bbl_path = os.path.join(CV, f'{name}.bbl')
+    if not os.path.exists(bbl_path):
+        return
+    with open(bbl_path, encoding='utf-8', errors='replace') as f:
+        text = f.read()
+
+    def repl(match):
+        key = match.group(1)
+        body = match.group(2).rstrip()
+        item = items_by_id.get(key)
+        if not item:
+            return match.group(0)
+        extras = [f'\\pdflink{{{_tex_url(f"{SITE}/files/{key}.pdf")}}}']
+        seen_types = set()
+        for lnk in item.get('links', []):
+            ltype = lnk['type']
+            macro = PUB_LINK_MACROS.get(ltype)
+            if macro and ltype not in seen_types:
+                seen_types.add(ltype)
+                extras.append(f'\\{macro}{{{_tex_url(_abs_url(lnk["url"]))}}}')
+        for aw in item.get('awards', []):
+            extras.append(f'\\pubaward{{{_tex_url(_abs_url(aw["url"]))}}}{{{_tex_text(aw["label"])}}}')
+        return f'\\bibitem{{{key}}}{body}\n' + '\n'.join(extras) + '\n\n'
+
+    pattern = re.compile(r'\\bibitem\{([^}]+)\}(.*?)(?=\\bibitem\{|\\end\{thebibliography\})', re.S)
+    updated = pattern.sub(repl, text)
+    with open(bbl_path, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(updated)
 
 
 def write_awards():
@@ -66,7 +122,7 @@ def run(*cmd):
 
 
 def main():
-    groups = write_groups()
+    groups, items_by_id = write_groups()
     write_awards()
     run('pdflatex', '-interaction=nonstopmode', TEX)
     for name in groups:
@@ -74,6 +130,7 @@ def main():
         warnings = [l for l in out.splitlines() if l.startswith('Warning') or 'error' in l.lower()]
         if code or warnings:
             print(f'bibtex {name}:', *warnings, sep='\n  ')
+        annotate_bbl(name, items_by_id)
     for _ in range(2):
         run('pdflatex', '-interaction=nonstopmode', TEX)
     with open(os.path.join(CV, f'{TEX}.log'), encoding='utf-8', errors='replace') as f:

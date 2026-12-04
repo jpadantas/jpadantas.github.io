@@ -38,6 +38,8 @@
 
 \def \name#1{\def\@name{#1}} % Defines the \name command to set name
 \def \@name {} % Sets \@name to empty by default
+\def \subtitle#1{\def\@subtitle{#1}} % Optional subtitle line under the name
+\let \@subtitle \relax
 
 \def \addressSep {$\diamond$} % Set default address separator to a diamond
 
@@ -72,7 +74,9 @@
 \def \printname {
   \begingroup
     \hfil{\MakeUppercase{\namesize\bf \@name}}\hfil
-    \nameskip\break
+    \par
+    \@ifundefined{@subtitle}{\nameskip}{%
+      \vspace{0.25em}\centerline{\small\textcolor{darkgray}{\@subtitle}}\par\smallskip}%
   \endgroup
 }
 
@@ -105,6 +109,7 @@
   \hrule % Horizontal line
   \begin{list}{}{ % List for each individual item in the section
     \setlength{\leftmargin}{1.5em} % Margin within the section
+    \setlength{\topsep}{2pt}
   }
   \item[]
 }{
@@ -126,7 +131,7 @@
    \itemsep -0.5em \vspace{-0.5em} % Compress items in list together for aesthetics
   }{
   \end{list}
-  \vspace{0.4em} % Some space after the list of bullet points
+  \vspace{0.25em} % Some space after the list of bullet points
 }
 %I removed $\cdot$ in  \begin{list}{}{\leftmargin=0em} $
 

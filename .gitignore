@@ -13,6 +13,7 @@ cv/*.log
 cv/*.out
 cv/*.synctex.gz
 cv/*.pdf
+cv/references/
 
 # Python cache
 __pycache__/

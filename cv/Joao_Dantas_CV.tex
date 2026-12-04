@@ -22,7 +22,17 @@
 
 \documentclass{resume} % Use the custom resume.cls style
 
-\usepackage[left=0.6in,top=0.45in,right=0.6in,bottom=0.45in]{geometry} % Document margins
+\usepackage[left=0.56in,top=0.42in,right=0.56in,bottom=0.48in,footskip=13pt]{geometry} % Document margins
+\usepackage{xcolor}
+\definecolor{awardgold}{HTML}{9A6F14}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\scriptsize\textcolor{gray}{Joao P. A. Dantas -- Curriculum Vitae}}
+\fancyfoot[C]{\scriptsize\textcolor{gray}{\today}}
+\fancyfoot[R]{\scriptsize\textcolor{gray}{Page \thepage\ of \pageref{LastPage}}}
 \usepackage[fixed]{fontawesome5}
 \usepackage[breaklinks=true,colorlinks,bookmarks=false]{hyperref}
 \hypersetup{
@@ -43,8 +53,10 @@
 \newcommand\pubprefix[1]{\renewcommand\@biblabel[1]{[#1##1]}}
 \makeatother
 \newcommand\pubgroup[1]{\par\needlines{7\baselineskip}\vspace{0.2em}\noindent{\small\textbf{#1}}\par}
+\let\oldthebibliography\thebibliography
+\renewcommand{\thebibliography}[1]{\oldthebibliography{#1}\setlength{\parskip}{0pt}\setlength{\itemsep}{3pt}}
 
-% Discrete icon-based tags for Certificate/Results/GitHub links
+% Discrete icon-based tags for Certificate/Results/GitHub/Publication links
 % Allow slightly looser lines instead of text running past the right margin
 \setlength{\emergencystretch}{3em}
 
@@ -53,6 +65,11 @@
 \newcommand{\resultlink}[1]{\nolinebreak\,\href{#1}{\footnotesize\faChartBar}}
 \newcommand{\ghlink}[1]{\nolinebreak\,\href{#1}{\footnotesize\faGithub}}
 \newcommand{\weblink}[1]{\nolinebreak\,\href{#1}{\footnotesize\faGlobe}}
+\newcommand{\pdflink}[1]{\nolinebreak\,\href{#1}{\footnotesize\faFilePdf}}
+\newcommand{\doilink}[1]{\nolinebreak\,\href{#1}{\footnotesize\faExternalLink*}}
+\newcommand{\arxivlink}[1]{\nolinebreak\,\href{#1}{\footnotesize\faBookOpen}}
+\newcommand{\videolink}[1]{\nolinebreak\,\href{#1}{\footnotesize\faYoutube}}
+\newcommand{\pubaward}[2]{\;\href{#1}{\textcolor{awardgold}{\scriptsize\faTrophy}\,\textit{\textcolor{awardgold}{#2}}}}
 
 \newcommand*{\boldname}[3]{%
   \def\lastname{#1}%
@@ -62,14 +79,11 @@
 
 %---------------------------------------------------------------------------------------
 \name{Joao P. A. Dantas} % Your name
+\subtitle{Research Engineer -- Institute for Advanced Studies (IEAv), Brazilian Air Force}
 
-% resume.cls prints the 3rd \address first, then the 1st and the 2nd
-\address{ \href{https://www.linkedin.com/in/jpdantas/}{\faLinkedin linkedin.com/in/jpdantas} \href{https://www.joaopadantas.com/}{\faGlobeAmericas joaopadantas.com}}
-
-\address{ \href{https://scholar.google.com/citations?user=RjeTT9cAAAAJ}{\faGraduationCap Google Scholar} \href{https://orcid.org/0000-0003-0300-8027}{\faOrcid orcid.org/0000-0003-0300-8027}}
-
-\address{\href{mailto:jpdantas@ita.br}{\faEnvelope jpdantas@ita.br} \href{https://wa.me/5512991335303}{\faPhoneSquare* +55 12 99133 5303}}
-% \href{https://github.com/jpadantas}{\faGithub github.com/jpadantas}
+% Two balanced contact lines (1st prints first, 2nd prints second when two \address calls are given)
+\address{\href{mailto:jpdantas@ita.br}{\faEnvelope\, jpdantas@ita.br}\hspace{1.4em}\href{https://wa.me/5512991335303}{\faPhoneSquare*\, +55 12 99133 5303}\hspace{1.4em}\href{https://www.joaopadantas.com/}{\faGlobeAmericas\, joaopadantas.com}}
+\address{\href{https://www.linkedin.com/in/jpdantas/}{\faLinkedin\, linkedin.com/in/jpdantas}\hspace{1.4em}\href{https://github.com/jpadantas}{\faGithub\, github.com/jpadantas}\hspace{1.4em}\href{https://scholar.google.com/citations?user=RjeTT9cAAAAJ}{\faGraduationCap\, Google Scholar}}
 \begin{document}
 \small
 
@@ -82,16 +96,17 @@
 {\bf \href{http://www.ita.br/}{Aeronautics Institute of Technology}}, São José dos Campos, Brazil
 \hfill {\em Feb 2019 -- Jun 2025} \\
 Ph.D. in Electronic and Computer Engineering \\
-Cum. GPA: 9.5 / 10.0
+Cum. GPA: 9.5 / 10.0 -- Advisors: Prof. Takashi Yoneyama and Prof. Marcos R. O. A. Maximo
 
 {\bf \href{https://www.cmu.edu/}{Carnegie Mellon University}}, Pittsburgh, PA
 \hfill {\em Nov 2021 -- Jan 2023} \\
-Ph.D. Exchange Program in Robotics
+Ph.D. Exchange Program in Robotics \\
+AirLab, Robotics Institute -- Advisor: Prof. Sebastian Scherer
 
 {\bf \href{http://www.ita.br/}{Aeronautics Institute of Technology}}, São José dos Campos, Brazil
 \hfill {\em Aug 2016 -- Jan 2019} \\
 M.Sc. in Electronic and Computer Engineering \\
-Cum. GPA: 8.5 / 10.0
+Cum. GPA: 8.5 / 10.0 -- Advisor: Prof. Takashi Yoneyama
 
 {\bf \href{https://www.stonybrook.edu/}{Stony Brook University}}, Stony Brook, NY
 \hfill {\em Jul 2014 -- Jul 2015} \\
@@ -102,6 +117,32 @@ Cum. GPA: 3.93 / 4.00
 \hfill {\em Jan 2011 -- Dec 2015} \\
 B.Sc. in Mechanical-Aeronautical Engineering\\
 Cum. GPA: 8.7 / 10.0
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	PROFESSIONAL EXPERIENCE
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Professional Experience}
+
+\begin{rSubsection}{\href{https://ieav.dcta.mil.br/}{Institute for Advanced Studies (IEAv)}}{Jan 2016 -- Present}{Research Engineer}{São José dos Campos, Brazil}
+    \item Research on military \textbf{Modeling \& Simulation}, \textbf{Machine Learning}, and data science for decision support systems, building simulation environments and analytical tools for complex aerospace scenarios.
+\end{rSubsection}
+
+\begin{rSubsection}{\href{https://www.fab.mil.br/index.php}{Brazilian Air Force (FAB)}}{Feb 2013 -- Present}{Captain Engineer Officer}{São José dos Campos, Brazil}
+    \item \textbf{Captain} (Dec 2022 -- Present): AI researcher, coordinator of defense offset programs, and firearms instructor.
+    \item \textbf{First Lieutenant} (Dec 2015 -- Dec 2022): data science research on defense scenario analysis and operational modeling.
+    \item \textbf{Officer Candidate} (Feb 2013 -- Dec 2015): ITA research on aerial robotics, plasma physics, and advanced materials.
+\end{rSubsection}
+
+\begin{rSubsection}{\href{https://site.coc.com.br/}{COC Educational System}}{Feb 2017 -- Jul 2021}{Mathematics Teacher and Scientific Olympiads Coordinator}{São José dos Campos, Brazil}
+    \item Orchestrated preparatory classes for Scientific Olympiads, guiding students to secure \textbf{158 medals} in 46 national and international competitions.
+\end{rSubsection}
+
+\begin{rSubsection}{\href{https://emergebrasil.in/en/}{Emerge Brazil}}{Oct 2016 -- Dec 2017}{Co-founder and Head of Communications}{São Paulo, Brazil}
+    \item Bridged scientific research with industry, mapping over \textbf{300 technologies} and facilitating \textbf{60} technology-industry partnerships in the Brazilian market.
+\end{rSubsection}
+
 \end{rSection}
 
 %----------------------------------------------------------------------------------------
@@ -146,36 +187,6 @@ Cum. GPA: 8.7 / 10.0
 \item Worked with \href{https://scholar.google.com.br/citations?user=gu-xROMAAAAJ&hl=pt-BR}{\textbf{Prof.~Dr.~Gilberto~Petraconi}} on the experimental analysis of thermionic cathode discharge and plasma physics in low-pressure environments for ion source efficiency improvement.
 \end{rSubsection}
 
-% \begin{rSubsection}{Plasma Physics and Aerospace Materials}{Aug 2011 -- Jul 2013}{\href{http://www.ita.br/}{Aeronautics Institute of Technology (ITA)}}{São José dos Campos, Brazil}
-% \item Worked with \href{https://scholar.google.com.br/citations?user=gu-xROMAAAAJ&hl=pt-BR}{\textbf{Prof.~Dr.~Gilberto~Petraconi}} on the experimental analysis of thermionic cathode discharge for ion source improvement, and the development of automatic data acquisition systems for plasma environments to characterize thermo-structural composite materials used in aerospace protective coatings.
-% \end{rSubsection}
-
-\end{rSection}
-
-%----------------------------------------------------------------------------------------
-%	PROFESSIONAL EXPERIENCE
-%----------------------------------------------------------------------------------------
-
-\begin{rSection}{Professional Experience}
-
-\begin{rSubsection}{\href{https://ieav.dcta.mil.br/}{Institute for Advanced Studies (IEAv)}}{Jan 2016 -- Present}{Research Engineer}{São José dos Campos, Brazil}
-    \item Research on military \textbf{Modeling \& Simulation}, \textbf{Machine Learning}, and data science for decision support systems, building simulation environments and analytical tools for complex aerospace scenarios.
-\end{rSubsection}
-
-\begin{rSubsection}{\href{https://www.fab.mil.br/index.php}{Brazilian Air Force (FAB)}}{Feb 2013 -- Present}{Captain Engineer Officer}{São José dos Campos, Brazil}
-    \item \textbf{Captain} (Dec 2022 -- Present): AI researcher, coordinator of defense offset programs, and firearms instructor.
-    \item \textbf{First Lieutenant} (Dec 2015 -- Dec 2022): data science research on defense scenario analysis and operational modeling.
-    \item \textbf{Officer Candidate} (Feb 2013 -- Dec 2015): ITA research on aerial robotics, plasma physics, and advanced materials.
-\end{rSubsection}
-
-\begin{rSubsection}{\href{https://site.coc.com.br/}{COC Educational System}}{Feb 2017 -- Jul 2021}{Mathematics Teacher and Scientific Olympiads Coordinator}{São José dos Campos, Brazil}
-    \item Orchestrated preparatory classes for Scientific Olympiads, guiding students to secure \textbf{158 medals} in 46 national and international competitions.
-\end{rSubsection}
-
-\begin{rSubsection}{\href{https://emergebrasil.in/en/}{Emerge Brazil}}{Oct 2016 -- Dec 2017}{Co-founder and Head of Communications}{São Paulo, Brazil}
-    \item Bridged scientific research with industry, mapping over \textbf{300 technologies} and facilitating \textbf{60} technology-industry partnerships in the Brazilian market.
-\end{rSubsection}
-
 \end{rSection}
 
 
@@ -213,9 +224,7 @@ Toolkits & NumPy $\diamond$ Pandas $\diamond$ Matplotlib $\diamond$ Scikit-Learn
 
 \begin{rSection}{Software}
 \footnotesize
-\textbf{Dec 2025:} DroneSwarm2D --- Autonomous drone swarm simulator for distributed defensive tactics. \mbox{(INPI BR 51 2026 003844-8).}
-\certlink{https://www.joaopadantas.com/certificates/2026_DroneSwarm2D_Software_Registry.pdf}
-\ghlink{https://github.com/lucasll37/DroneSwarm2D-lib}\\
+\textbf{Dec 2025:} DroneSwarm2D --- Autonomous drone swarm simulator for distributed defensive tactics. (INPI BR 51 2026 \mbox{003844-8).\certlink{https://www.joaopadantas.com/certificates/2026_DroneSwarm2D_Software_Registry.pdf}\ghlink{https://github.com/lucasll37/DroneSwarm2D-lib}}\\
 \textbf{Dec 2025:} AsaGym --- Reinforcement Learning library for aerospace scenarios evaluation. \mbox{(INPI BR 51 2026 003324-1).}
 \certlink{https://www.joaopadantas.com/certificates/2026_AsaGym_Software_Registry.pdf}
 \ghlink{https://github.com/ASA-Simulation/asa-gym}\\
@@ -315,7 +324,5 @@ Toolkits & NumPy $\diamond$ Pandas $\diamond$ Matplotlib $\diamond$ Scikit-Learn
 \item \textbf{Outdoors and Interests:} Orienteering, trekking, reading (science fiction), chess, and traveling.
 \end{itemize}
 \end{rSection}
-
-\today
 
 \end{document}

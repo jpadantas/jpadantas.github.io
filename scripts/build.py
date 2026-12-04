@@ -265,6 +265,17 @@ def css_version():
         return hashlib.sha1(f.read().replace(b'\r\n', b'\n')).hexdigest()[:8]
 
 
+def awards_html(p, indent, root_rel=False):
+    items = p.get('awards', [])
+    if not items:
+        return ''
+    badges = []
+    for aw in items:
+        href = absolute(aw['url']) if root_rel else aw['url']
+        badges.append(f'<a href="{esc(href)}" class="award-badge"><i class="fa-solid fa-trophy"></i> {esc(aw["label"])}</a>')
+    return f'\n{indent}<div class="pub-awards">\n' + '\n'.join(f'{indent}  {b}' for b in badges) + f'\n{indent}</div>'
+
+
 def render_page(p, template, header, footer):
     thumb, thumb_w, thumb_h = images.optimized(p['thumbnail'], PAGE_THUMB_WIDTH)
     lang = p.get('language', 'en')
@@ -290,6 +301,7 @@ def render_page(p, template, header, footer):
         authors=authors_html(p),
         equal_note='\n        <div class="pub-note">* Equal contribution</div>' if p.get('equal_contribution') else '',
         reference=esc(full_reference(p)),
+        awards=awards_html(p, '        ', root_rel=True),
         buttons=page_buttons(p),
         thumbnail=esc(absolute(thumb)),
         thumb_width=thumb_w,
@@ -330,7 +342,7 @@ def render_list_item(p):
           </div>{note}
           <div class="pub-venue">
             {esc(p['venue'])}
-          </div>
+          </div>{awards_html(p, '          ', root_rel=False)}
           <div class="pub-links">
 {chr(10).join(link_html)}
           </div>
