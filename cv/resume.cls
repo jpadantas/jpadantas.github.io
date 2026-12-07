@@ -73,7 +73,7 @@
 % \printname is used to print the name as a page header
 \def \printname {
   \begingroup
-    \hfil{\MakeUppercase{\namesize\bf \@name}}\hfil
+    \centerline{\MakeUppercase{\namesize\bf \@name}}
     \par
     \@ifundefined{@subtitle}{\nameskip}{%
       \vspace{0.25em}\centerline{\small\textcolor{darkgray}{\@subtitle}}\par\smallskip}%
