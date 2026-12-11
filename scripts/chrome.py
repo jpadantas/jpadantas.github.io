@@ -10,6 +10,7 @@ NAV = [
     ('Publications', 'publications.html'),
     ('Software', 'software.html'),
     ('Research', 'research.html'),
+    ('Teaching', 'teaching.html'),
     ('Awards', 'awards.html'),
     ('Media', 'media.html'),
     ('CV', 'files/Joao_Dantas_CV.pdf'),
@@ -36,6 +37,7 @@ PAGES = {
     'publications.html': ('Publications', ''),
     'software.html': ('Software', ''),
     'research.html': ('Research', ''),
+    'teaching.html': ('Teaching', ''),
     'awards.html': ('Awards', ''),
     'media.html': ('Media', ''),
     '404.html': (None, '/'),
@@ -48,6 +50,26 @@ def _href(path, prefix):
     return path or './'
 
 
+THEME_INIT = (
+    "<script>(function(){var t=null;try{t=localStorage.getItem('theme');}catch(e){}"
+    "if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';"
+    "document.documentElement.setAttribute('data-theme',t);})();</script>"
+)
+THEME_TOGGLE_JS = (
+    "<script>(function(){var b=document.getElementById('theme-toggle');if(!b)return;"
+    "function sync(){var d=document.documentElement.getAttribute('data-theme')==='dark';"
+    "b.setAttribute('aria-pressed',d?'true':'false');"
+    "b.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');"
+    "b.setAttribute('title',d?'Switch to light mode':'Switch to dark mode');}"
+    "sync();b.addEventListener('click',function(){"
+    "var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';"
+    "document.documentElement.setAttribute('data-theme',n);"
+    "try{localStorage.setItem('theme',n);}catch(e){}sync();});})();</script>"
+)
+MOON_SVG = '<svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>'
+SUN_SVG = '<svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>'
+
+
 def header(active, prefix, indent=''):
     i = indent
     items = []
@@ -56,10 +78,12 @@ def header(active, prefix, indent=''):
         items.append(f'{i}            <li><a href="{_href(path, prefix)}"{cls}>{label}</a></li>')
     return '\n'.join([
         f'{i}<header class="site-header">',
+        f'{i}    {THEME_INIT}',
         f'{i}    <nav class="nav-container" aria-label="Main navigation">',
         f'{i}        <ul class="site-nav">',
         *items,
         f'{i}        </ul>',
+        f'{i}        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">{MOON_SVG}{SUN_SVG}</button>',
         f'{i}    </nav>',
         f'{i}</header>',
     ])
@@ -77,6 +101,7 @@ def footer(indent=''):
         *links,
         f'{i}    </div>',
         f'{i}    <p class="copyright">{COPYRIGHT}</p>',
+        f'{i}    {THEME_TOGGLE_JS}',
         f'{i}</footer>',
     ])
 

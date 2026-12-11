@@ -1,5 +1,13 @@
 {
   "_comment": "Site-only data for each publication. Citation data comes from bib/<id>.bib and the abstract from abstract/<id>.txt. After editing, run: python scripts/build.py",
+  "projects": {
+    "c2": "C2 — Command and Control through Massive Aerospace Data Fusion",
+    "asa": "ASA — Aerospace Simulation Environment",
+    "cmu": "Safe and Seamless Operation in Shared Airspace (CMU AirLab)",
+    "itacopter": "ITACOPTER 1 — Hexacopter for Civil Construction Monitoring",
+    "plasma": "Automatic Data Acquisition in Plasma Tunnel Tests",
+    "thermionic": "Thermionic Cathode Discharge in Low Pressure"
+  },
   "sections": [
     {
       "title": "Journals",
@@ -15,6 +23,9 @@
               "type": "publisher",
               "url": "https://doi.org/10.1109/ACCESS.2026.3744986"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -35,6 +46,9 @@
               "type": "arxiv",
               "url": "https://arxiv.org/abs/2610.32864"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -59,6 +73,9 @@
               "type": "arxiv",
               "url": "https://arxiv.org/abs/2309.08680"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -75,6 +92,9 @@
               "type": "github",
               "url": "https://github.com/ASA-Simulation/AsaFG"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -96,6 +116,9 @@
               "type": "github",
               "url": "https://github.com/ASA-Simulation/asa-gym"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -112,6 +135,9 @@
               "type": "github",
               "url": "https://github.com/jpadantas/pop-up_attack_generative"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -128,6 +154,9 @@
               "type": "publisher",
               "url": "https://ieeexplore.ieee.org/abstract/document/10975034"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -160,6 +189,9 @@
               "type": "github",
               "url": "https://github.com/castacks/TartanAviation"
             }
+          ],
+          "projects": [
+            "cmu"
           ]
         },
         {
@@ -176,6 +208,9 @@
               "type": "video",
               "url": "https://www.youtube.com/watch?v=CSMWbbBJ9TM"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -204,6 +239,9 @@
               "type": "arxiv",
               "url": "https://arxiv.org/abs/2309.13144"
             }
+          ],
+          "projects": [
+            "cmu"
           ]
         },
         {
@@ -224,6 +262,9 @@
               "type": "github",
               "url": "https://github.com/jpadantas/machine-learning-bvr-air-combat"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -236,6 +277,9 @@
               "type": "publisher",
               "url": "https://journals.sagepub.com/doi/abs/10.1177/00375497211063380"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -288,6 +332,9 @@
               "type": "arxiv",
               "url": "https://arxiv.org/abs/2611.35490"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -309,6 +356,9 @@
               "type": "researchgate",
               "url": "https://www.researchgate.net/publication/415015965_HaltSim_Uma_Ferramenta_de_Avaliacao_para_Criterios_de_Parada_em_Simulacoes_Estocasticas"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -325,6 +375,9 @@
               "type": "slides",
               "url": "files/dantas2026offline_slides.pdf"
             }
+          ],
+          "projects": [
+            "c2"
           ]
         },
         {
@@ -349,6 +402,9 @@
               "type": "arxiv",
               "url": "https://arxiv.org/abs/2606.14006"
             }
+          ],
+          "projects": [
+            "c2"
           ]
         },
         {
@@ -373,6 +429,9 @@
               "type": "poster",
               "url": "files/dantas2025offline_poster.pdf"
             }
+          ],
+          "projects": [
+            "c2"
           ]
         },
         {
@@ -397,6 +456,9 @@
               "type": "arxiv",
               "url": "https://arxiv.org/abs/2207.12084"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -418,6 +480,9 @@
               "type": "researchgate",
               "url": "https://www.researchgate.net/publication/395868278_Analise_das_Formaturas_Operacionais_no_Combate_Aereo_Alem_do_Alcance_Visual_para_Infiltracao_em_Territorio_Inimigo"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -484,6 +549,9 @@
               "type": "github",
               "url": "https://github.com/jpadantas/pop-up_attack"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -505,6 +573,9 @@
               "type": "researchgate",
               "url": "https://www.researchgate.net/publication/383697123_Aprendizado_de_Maquina_para_a_Otimizacao_da_Obtencao_de_Resultados_em_Simulacoes_de_Defesa_Aeroespacial"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -525,6 +596,9 @@
               "type": "arxiv",
               "url": "https://arxiv.org/abs/2310.00001"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -553,6 +627,9 @@
               "type": "github",
               "url": "https://github.com/jpadantas/social-navigation-metrics"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -577,6 +654,9 @@
               "type": "arxiv",
               "url": "https://arxiv.org/abs/2311.11905"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -594,6 +674,9 @@
               "type": "researchgate",
               "url": "https://www.researchgate.net/publication/379122416_Ambiente_de_Simulacao_Aeroespacial_Capacidades_e_Potenciais_Beneficios_para_a_Industria_de_Defesa_Brasileira"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -624,6 +707,9 @@
               "type": "publisher",
               "url": "https://dl.acm.org/doi/10.1145/3573900.3593631"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -648,6 +734,9 @@
               "type": "github",
               "url": "https://github.com/jpadantas/effective-missile-launch"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -668,6 +757,9 @@
               "type": "arxiv",
               "url": "https://arxiv.org/abs/2211.06932"
             }
+          ],
+          "projects": [
+            "cmu"
           ]
         },
         {
@@ -720,6 +812,9 @@
               "type": "github",
               "url": "https://github.com/jpadantas/bracis2021"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -748,6 +843,9 @@
               "type": "github",
               "url": "https://github.com/jpadantas/lars2021"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -761,6 +859,9 @@
               "type": "slides",
               "url": "files/dantas2013aquisicao_slides.pdf"
             }
+          ],
+          "projects": [
+            "plasma"
           ]
         },
         {
@@ -774,6 +875,9 @@
               "type": "slides",
               "url": "files/dantas2012estudo_slides.pdf"
             }
+          ],
+          "projects": [
+            "thermionic"
           ]
         }
       ]
@@ -802,6 +906,9 @@
               "type": "library",
               "url": "http://www.bdita.bibl.ita.br/tesesdigitais/80511.pdf"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         },
         {
@@ -828,6 +935,9 @@
               "type": "library",
               "url": "http://www.bdita.bibl.ita.br/TGsDigitais/69611.pdf"
             }
+          ],
+          "projects": [
+            "itacopter"
           ]
         }
       ]
@@ -850,6 +960,9 @@
               "type": "github",
               "url": "https://github.com/jpadantas/simulation-optimization"
             }
+          ],
+          "projects": [
+            "asa"
           ]
         }
       ]

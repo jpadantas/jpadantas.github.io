@@ -30,7 +30,7 @@
     <noscript>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     </noscript>
-    <link href="css/style.css?v=dd3e6155" rel="stylesheet" />
+    <link href="css/style.css?v=09b41563" rel="stylesheet" />
     <link rel="preload" href="/fonts/fa-solid-subset.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/fa-brands-subset.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/academicons-subset.woff2" as="font" type="font/woff2" crossorigin />
@@ -89,7 +89,7 @@
             "name": "ASA — Aerospace Simulation Environment",
             "description": "Development of the ASA Aerospace Simulation Environment for evaluating complex military operational scenarios.",
             "startDate": "2020-12",
-            "url": "https://www.asa.dcta.mil.br/"
+            "url": "https://www.joaopadantas.com/research.html"
           }
         },
         {
@@ -123,16 +123,19 @@
 
 <body>
     <header class="site-header">
+        <script>(function(){var t=null;try{t=localStorage.getItem('theme');}catch(e){}if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);})();</script>
         <nav class="nav-container" aria-label="Main navigation">
             <ul class="site-nav">
                 <li><a href="./">About</a></li>
                 <li><a href="publications.html">Publications</a></li>
                 <li><a href="software.html">Software</a></li>
                 <li><a href="research.html" class="active">Research</a></li>
+                <li><a href="teaching.html">Teaching</a></li>
                 <li><a href="awards.html">Awards</a></li>
                 <li><a href="media.html">Media</a></li>
                 <li><a href="files/Joao_Dantas_CV.pdf">CV</a></li>
             </ul>
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
         </nav>
     </header>
 
@@ -180,6 +183,8 @@
                         </ul>
                     </div>
                     <div class="project-links pub-links">
+                        <a href="publications.html?project=c2" class="cert-tag" data-project-count="c2"><i
+                                class="fa-solid fa-file-lines"></i> Related publications (3)</a>
                     </div>
                 </div>
             </div>
@@ -209,8 +214,8 @@
                         </ul>
                     </div>
                     <div class="project-links pub-links">
-                        <a href="https://www.asa.dcta.mil.br/" class="cert-tag"><i class="fa-solid fa-globe"></i>
-                            Website</a>
+                        <a href="publications.html?project=asa" class="cert-tag" data-project-count="asa"><i
+                                class="fa-solid fa-file-lines"></i> Related publications (26)</a>
                     </div>
                 </div>
             </div>
@@ -264,6 +269,8 @@
                     <div class="project-links pub-links">
                         <a href="https://theairlab.org/aitf/" class="cert-tag"><i class="fa-solid fa-globe"></i>
                             Website</a>
+                        <a href="publications.html?project=cmu" class="cert-tag" data-project-count="cmu"><i
+                                class="fa-solid fa-file-lines"></i> Related publications (3)</a>
                     </div>
                 </div>
             </div>
@@ -294,6 +301,8 @@
                         </ul>
                     </div>
                     <div class="project-links pub-links">
+                        <a href="publications.html?project=itacopter" class="cert-tag" data-project-count="itacopter"><i
+                                class="fa-solid fa-file-lines"></i> Related publication (1)</a>
                     </div>
                 </div>
             </div>
@@ -343,9 +352,8 @@
                         </ul>
                     </div>
                     <div class="project-links pub-links">
-                        <a href="files/dantas2013aquisicao_slides.pdf" class="cert-tag"><i
-                                class="fa-solid fa-chalkboard-user"></i>
-                            Presentation</a>
+                        <a href="publications.html?project=plasma" class="cert-tag" data-project-count="plasma"><i
+                                class="fa-solid fa-file-lines"></i> Related publication (1)</a>
                     </div>
                 </div>
             </div>
@@ -371,9 +379,8 @@
                         </ul>
                     </div>
                     <div class="project-links pub-links">
-                        <a href="files/dantas2012estudo_slides.pdf" class="cert-tag"><i
-                                class="fa-solid fa-chalkboard-user"></i>
-                            Presentation</a>
+                        <a href="publications.html?project=thermionic" class="cert-tag" data-project-count="thermionic"><i
+                                class="fa-solid fa-file-lines"></i> Related publication (1)</a>
                     </div>
                 </div>
             </div>
@@ -393,6 +400,7 @@
             <a href="https://lattes.cnpq.br/3402961044482021" rel="me" aria-label="Lattes CV" title="Lattes CV"><i class="ai ai-lattes"></i></a>
         </div>
         <p class="copyright">© Joao P. A. Dantas 2026–present</p>
+        <script>(function(){var b=document.getElementById('theme-toggle');if(!b)return;function sync(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.setAttribute('aria-pressed',d?'true':'false');b.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');b.setAttribute('title',d?'Switch to light mode':'Switch to dark mode');}sync();b.addEventListener('click',function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}sync();});})();</script>
     </footer>
     <script>
         // Scroll Reveal Logic

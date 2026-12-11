@@ -60,11 +60,46 @@ a:hover {
     justify-content: center;
     align-items: center;
     height: var(--nav-height);
+    position: relative;
+}
+
+.theme-toggle {
+    position: absolute;
+    right: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--secondary-color);
+    cursor: pointer;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.theme-toggle:hover {
+    color: var(--primary-color);
+    background: rgba(128, 128, 128, 0.1);
+    border-color: var(--border-color);
+}
+
+.theme-toggle .icon-sun {
+    display: none;
+}
+
+[data-theme="dark"] .theme-toggle .icon-moon {
+    display: none;
+}
+
+[data-theme="dark"] .theme-toggle .icon-sun {
+    display: block;
 }
 
 .site-nav {
     display: flex;
-    gap: 2rem;
+    gap: 1.5rem;
     list-style: none;
 }
 
@@ -142,9 +177,15 @@ a:hover {
     height: 220px;
     border-radius: 50%;
     object-fit: cover;
+    display: block;
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
     margin-bottom: 2rem;
-    /* Removed border for cleaner look */
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.profile-image-large:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 0 3px var(--background), 0 0 0 5.5px var(--link-hover), 0 18px 38px rgba(0, 0, 0, 0.22);
 }
 
 .profile-name {
@@ -752,6 +793,7 @@ img[src*="ita.png"] {
 
 .project-date {
     display: inline-block;
+    align-self: flex-start;
     font-size: 0.8rem;
     font-weight: 600;
     text-transform: uppercase;
@@ -1041,6 +1083,11 @@ img[src*="ita.png"] {
     .profile-image-large {
         width: 200px;
         height: 200px;
+    }
+
+    .theme-toggle {
+        position: static;
+        margin-top: 0.45rem;
     }
 
     .publication-item-with-thumb,
@@ -1465,4 +1512,276 @@ button.cite-tag {
     .paper-title {
         font-size: 1.5rem;
     }
+}
+
+/* === Project Filter Banner (Research -> Publications) === */
+.project-filter-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 0.65rem 1rem;
+    margin: -0.5rem 0 1.5rem;
+    border-radius: 10px;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    color: var(--primary-color);
+    font-size: 0.9rem;
+}
+
+.project-filter-clear {
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 500;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-color);
+    background: var(--background);
+    color: var(--primary-color);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.project-filter-clear:hover {
+    border-color: var(--link-hover);
+    color: var(--link-hover);
+}
+
+/* === Dark Theme === */
+[data-theme="dark"] {
+    --primary-color: #eceef2;
+    --secondary-color: #9ca3af;
+    --link-color: #eceef2;
+    --link-hover: #60a5fa;
+    --background: #111317;
+    --border-color: #272c36;
+    color-scheme: dark;
+}
+
+[data-theme="dark"] .site-header {
+    background: rgba(17, 19, 23, 0.92);
+}
+
+@media (max-width: 768px) {
+    [data-theme="dark"] .site-header {
+        background: #111317;
+    }
+}
+
+[data-theme="dark"] .profile-image-large {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.55);
+}
+
+[data-theme="dark"] .profile-image-large:hover {
+    box-shadow: 0 0 0 3px var(--background), 0 0 0 5.5px var(--link-hover), 0 18px 40px rgba(0, 0, 0, 0.6);
+}
+
+[data-theme="dark"] .institution-logo {
+    filter: grayscale(100%) brightness(1.45);
+    opacity: 0.72;
+}
+
+[data-theme="dark"] .profile-logos a:hover .institution-logo {
+    filter: grayscale(0%) brightness(1.08);
+    opacity: 1;
+}
+
+[data-theme="dark"] .search-container {
+    background: #181b21;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark"] .search-container:focus-within {
+    box-shadow: 0 4px 16px rgba(96, 165, 250, 0.18);
+}
+
+[data-theme="dark"] .search-container input::placeholder {
+    color: #6b7280;
+}
+
+[data-theme="dark"] .pub-filter:hover {
+    background: #1f242e;
+    border-color: #3a4252;
+}
+
+[data-theme="dark"] .pub-filter.active:hover {
+    background: var(--primary-color);
+    color: var(--background);
+    border-color: var(--primary-color);
+}
+
+[data-theme="dark"] .pub-title {
+    border-bottom-color: #232833;
+}
+
+[data-theme="dark"] .publication-item-with-thumb {
+    border-bottom-color: #232833;
+}
+
+[data-theme="dark"] .publication-item-with-thumb:hover {
+    background: rgba(255, 255, 255, 0.025);
+}
+
+[data-theme="dark"] .pub-thumb img {
+    background: #181b21;
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .pub-links a:hover {
+    background: #222733;
+    border-color: #3a4252;
+    color: var(--link-hover);
+}
+
+[data-theme="dark"] .pub-links a.alt {
+    background: #181b21;
+    border-color: var(--border-color);
+}
+
+[data-theme="dark"] .pub-abstract {
+    background: #181b21;
+    color: #cbd5e1;
+}
+
+[data-theme="dark"] .status-badge {
+    background: #1f242e;
+    color: #cbd5e1;
+    border-color: #313847;
+}
+
+[data-theme="dark"] .status-badge i {
+    color: #9ca3af;
+}
+
+[data-theme="dark"] .pub-title:hover .status-badge {
+    background: #2a3140;
+    color: #f3f4f6;
+}
+
+[data-theme="dark"] .pub-links .cert-tag,
+[data-theme="dark"] .project-links .cert-tag,
+[data-theme="dark"] .cert-tag,
+[data-theme="dark"] .pub-venue .cite-tag,
+[data-theme="dark"] .paper-actions a,
+[data-theme="dark"] .media-card {
+    background: #181b21;
+    border-color: var(--border-color);
+    color: #d1d5db;
+}
+
+[data-theme="dark"] .pub-links .cert-tag:hover,
+[data-theme="dark"] .project-links .cert-tag:hover,
+[data-theme="dark"] .cert-tag:hover,
+[data-theme="dark"] .pub-venue .cite-tag:hover,
+[data-theme="dark"] .paper-actions a:hover {
+    background: #232834 !important;
+    border-color: #3d4657 !important;
+    color: var(--link-hover) !important;
+}
+
+[data-theme="dark"] .award-badge {
+    background: rgba(212, 167, 44, 0.14);
+    border-color: rgba(212, 167, 44, 0.35);
+    color: #f0c85a;
+}
+
+[data-theme="dark"] .award-badge:hover {
+    background: rgba(212, 167, 44, 0.24);
+    border-color: rgba(240, 200, 90, 0.55);
+    color: #fde68a;
+}
+
+[data-theme="dark"] .award-badge i {
+    color: #f0c85a;
+}
+
+[data-theme="dark"] .project-filter-banner {
+    background: #181b21;
+    border-color: #2f3644;
+}
+
+[data-theme="dark"] .project-date {
+    background: #1d222b;
+    color: #cbd5e1;
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .project-thumb {
+    background: #181b21;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="dark"] .project-desc,
+[data-theme="dark"] .project-desc li,
+[data-theme="dark"] .software-desc,
+[data-theme="dark"] .award-desc {
+    color: #d1d5db;
+}
+
+[data-theme="dark"] .media-item {
+    border-bottom-color: var(--border-color);
+}
+
+[data-theme="dark"] .media-item:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+[data-theme="dark"] .media-item .media-thumb {
+    background: #181b21;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="dark"] .software-icon {
+    background: #181b21;
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .modal {
+    background-color: rgba(0, 0, 0, 0.72);
+}
+
+[data-theme="dark"] .modal-content {
+    background-color: #181b21;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="dark"] pre#bibtex-text {
+    background: #111317;
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .bib-type {
+    color: #60a5fa;
+}
+
+[data-theme="dark"] .bib-key {
+    color: #fb923c;
+}
+
+[data-theme="dark"] .bib-field {
+    color: #34d399;
+}
+
+[data-theme="dark"] .copy-btn {
+    background: #222733;
+    border-color: var(--border-color);
+    color: var(--primary-color);
+}
+
+[data-theme="dark"] .copy-btn:hover {
+    background: #2c3342;
+}
+
+[data-theme="dark"] .footer-icons a:hover .fa-github {
+    color: #ffffff;
+}
+
+[data-theme="dark"] .footer-icons a:hover .ai-lattes {
+    color: #60a5fa;
+}
+
+[data-theme="dark"] .footer-icons a:hover .ai-researcherid {
+    color: #60a5fa;
 }

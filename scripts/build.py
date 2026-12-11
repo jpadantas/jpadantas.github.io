@@ -49,7 +49,7 @@ PAGE_IMAGE_WIDTHS = {'index.html': 440, 'software.html': 320, 'research.html': 9
 LIST_THUMB_WIDTH = 320  # shown at 160 px in publications.html
 PAGE_THUMB_WIDTH = 880  # shown at 440 px on each publication page
 MAIN_PAGES = [('', '1.00'), ('publications.html', '0.90'), ('software.html', '0.80'),
-              ('research.html', '0.80'), ('awards.html', '0.70'), ('media.html', '0.70')]
+              ('research.html', '0.80'), ('teaching.html', '0.70'), ('awards.html', '0.70'), ('media.html', '0.70')]
 
 esc = html.escape
 
@@ -329,7 +329,8 @@ def render_list_item(p):
     link_html.append(f'            <a href="publications/{pid}/#cite" onclick="openBibtex(\'{pid}\'); return false;" title="Cite"><i class="fa-solid fa-quote-right"></i></a>')
     note = '\n          <div class="pub-note">* Equal contribution</div>' if p.get('equal_contribution') else ''
     lang = f' lang="{p["language"]}"' if p.get('language') else ''
-    return f'''      <div class="publication-item-with-thumb{reveal}" id="{pid}">
+    projs = f' data-projects="{" ".join(p["projects"])}"' if p.get('projects') else ''
+    return f'''      <div class="publication-item-with-thumb{reveal}" id="{pid}"{projs}>
         <div class="pub-thumb">
           <img width="{thumb_w}" height="{thumb_h}" alt="{esc(p['thumbnail_alt'])}" loading="lazy" src="{esc(thumb)}" />
         </div>
@@ -364,6 +365,8 @@ def render_filters(data):
         out.append(f'      <button type="button" class="pub-filter{active}" aria-pressed="{pressed}" '
                    f'onclick="filterKind(\'{kind}\', this)">{esc(label)} <span class="pub-filter-count">{count}</span></button>')
     out.append('    </div>')
+    proj_json = esc(json.dumps(data.get('projects', {}), ensure_ascii=False))
+    out.append(f'    <div id="project-filter-banner" class="project-filter-banner" data-project-labels="{proj_json}" style="display: none;"></div>')
     return '\n'.join(out)
 
 
@@ -456,6 +459,24 @@ def main():
         if page == 'awards.html':
             nl = '\r\n' if '\r\n' in updated else '\n'
             updated = replace_region(updated, 'awards', awards.sections_html().replace('\n', nl))
+        if page == 'research.html':
+            proj_counts = {}
+            for p in pubs:
+                for slug in p.get('projects', []):
+                    proj_counts[slug] = proj_counts.get(slug, 0) + 1
+
+            def _sync_proj_count(m):
+                slug = m.group(1)
+                n = proj_counts.get(slug, 0)
+                word = 'publication' if n == 1 else 'publications'
+                return f'{m.group(0)[:m.start(2) - m.start(0)]}Related {word} ({n}){m.group(0)[m.end(2) - m.start(0):]}'
+
+            updated = re.sub(
+                r'data-project-count="([^"]+)"[^>]*>.*?(Related publications? \(\d+\))',
+                _sync_proj_count,
+                updated,
+                flags=re.S,
+            )
         if page in PAGE_IMAGE_WIDTHS:
             updated = images.rewrite_img_tags(updated, PAGE_IMAGE_WIDTHS[page])
         if updated != original:

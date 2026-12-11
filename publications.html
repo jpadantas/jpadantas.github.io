@@ -60,7 +60,7 @@
   <noscript>
       <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   </noscript>
-  <link href="css/style.css?v=dd3e6155" rel="stylesheet" />
+  <link href="css/style.css?v=09b41563" rel="stylesheet" />
   <link rel="preload" href="/fonts/fa-solid-subset.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/fa-brands-subset.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/academicons-subset.woff2" as="font" type="font/woff2" crossorigin />
@@ -355,16 +355,19 @@
 
 <body>
   <header class="site-header">
+      <script>(function(){var t=null;try{t=localStorage.getItem('theme');}catch(e){}if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);})();</script>
       <nav class="nav-container" aria-label="Main navigation">
           <ul class="site-nav">
               <li><a href="./">About</a></li>
               <li><a href="publications.html" class="active">Publications</a></li>
               <li><a href="software.html">Software</a></li>
               <li><a href="research.html">Research</a></li>
+              <li><a href="teaching.html">Teaching</a></li>
               <li><a href="awards.html">Awards</a></li>
               <li><a href="media.html">Media</a></li>
               <li><a href="files/Joao_Dantas_CV.pdf">CV</a></li>
           </ul>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
       </nav>
   </header>
   <main class="main-content reveal">
@@ -385,10 +388,11 @@
       <button type="button" class="pub-filter" aria-pressed="false" onclick="filterKind('thesis', this)">Theses <span class="pub-filter-count">3</span></button>
       <button type="button" class="pub-filter" aria-pressed="false" onclick="filterKind('preprint', this)">Pre-Prints <span class="pub-filter-count">1</span></button>
     </div>
+    <div id="project-filter-banner" class="project-filter-banner" data-project-labels="{&quot;c2&quot;: &quot;C2 — Command and Control through Massive Aerospace Data Fusion&quot;, &quot;asa&quot;: &quot;ASA — Aerospace Simulation Environment&quot;, &quot;cmu&quot;: &quot;Safe and Seamless Operation in Shared Airspace (CMU AirLab)&quot;, &quot;itacopter&quot;: &quot;ITACOPTER 1 — Hexacopter for Civil Construction Monitoring&quot;, &quot;plasma&quot;: &quot;Automatic Data Acquisition in Plasma Tunnel Tests&quot;, &quot;thermionic&quot;: &quot;Thermionic Cathode Discharge in Low Pressure&quot;}" style="display: none;"></div>
     <section class="publications-section" data-kind="journal">
       <h2 class="section-title">Journals</h2>
       <!-- 2026 -->
-      <div class="publication-item-with-thumb reveal" id="nunes2026stopping">
+      <div class="publication-item-with-thumb reveal" id="nunes2026stopping" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Stopping Criteria in Simulation: A Survey of Methods, Applications, Challenges, and Future Directions" loading="lazy" src="img/opt/nunes2026stopping-320.webp" />
         </div>
@@ -413,7 +417,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb reveal" id="dantas2026poker">
+      <div class="publication-item-with-thumb reveal" id="dantas2026poker" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: PoKER: a probability of kill estimation rate model for air-to-air missiles" loading="lazy" src="img/opt/dantas2026poker-320.webp" />
         </div>
@@ -441,7 +445,7 @@
         </div>
       </div>
       <!-- 2025 -->
-      <div class="publication-item-with-thumb reveal" id="dantas2025asasimaas">
+      <div class="publication-item-with-thumb reveal" id="dantas2025asasimaas" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="319" alt="Preview of paper: ASA-SimaaS: Advancing Digital Transformation through Simulation Services in the Brazilian Air Force" loading="lazy" src="img/opt/dantas2025asasimaas-320.webp" />
         </div>
@@ -469,7 +473,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="silva2025asafg">
+      <div class="publication-item-with-thumb" id="silva2025asafg" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: AsaFG: A Human-in-the-Loop Integration Module for Air Combat Simulations" loading="lazy" src="img/opt/silva2025asafg-320.webp" />
         </div>
@@ -495,7 +499,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="dantas2025deep">
+      <div class="publication-item-with-thumb" id="dantas2025deep" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Deep Reinforcement Learning Agents With Collective Situational Awareness for Beyond Visual Range Air Combat" loading="lazy" src="img/opt/dantas2025deep-320.webp" />
         </div>
@@ -522,7 +526,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="dantas2025autonomous">
+      <div class="publication-item-with-thumb" id="dantas2025autonomous" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Autonomous Aircraft Tactical Pop-Up Attack Using Imitation and Generative Learning" loading="lazy" src="img/opt/dantas2025autonomous-320.webp" />
         </div>
@@ -548,7 +552,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="costa2025simulation">
+      <div class="publication-item-with-thumb" id="costa2025simulation" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Simulation and Machine Learning in Beyond Visual Range Air Combat: A Survey" loading="lazy" src="img/opt/costa2025simulation-320.webp" />
         </div>
@@ -600,7 +604,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="patrikar2025image">
+      <div class="publication-item-with-thumb" id="patrikar2025image" data-projects="cmu">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Image, speech, and ADS-B trajectory datasets for terminal airspace operations (TartanAviation)" loading="lazy" src="img/opt/patrikar2025image-320.webp" />
         </div>
@@ -627,7 +631,7 @@
         </div>
       </div>
       <!-- 2024 -->
-      <div class="publication-item-with-thumb" id="viscardi2024advanced">
+      <div class="publication-item-with-thumb" id="viscardi2024advanced" data-projects="asa">
         <div class="pub-thumb">
           <img width="230" height="230" alt="Preview of paper: Advanced Defensive Tactics: Integrating Simulation and Machine Learning in Aerial Warfare" loading="lazy" src="img/opt/viscardi2024advanced-320.webp" />
         </div>
@@ -653,7 +657,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="navarro2024sorts">
+      <div class="publication-item-with-thumb" id="navarro2024sorts" data-projects="cmu">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: SoRTS: Learned Tree Search for Long Horizon Social Robot Navigation" loading="lazy" src="img/opt/navarro2024sorts-320.webp" />
         </div>
@@ -683,7 +687,7 @@
         </div>
       </div>
       <!-- 2022 -->
-      <div class="publication-item-with-thumb" id="dantas2022machine">
+      <div class="publication-item-with-thumb" id="dantas2022machine" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Machine Learning for Beyond Visual Range Air Combat" loading="lazy" src="img/opt/dantas2022machine-320.webp" />
         </div>
@@ -710,7 +714,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="costa2022formation">
+      <div class="publication-item-with-thumb" id="costa2022formation" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Formation control method based on artificial potential fields for aircraft flight simulation" loading="lazy" src="img/opt/costa2022formation-320.webp" />
         </div>
@@ -816,7 +820,7 @@
     <section class="publications-section" data-kind="conference">
       <h2 class="section-title">Conferences</h2>
       <!-- 2026 -->
-      <div class="publication-item-with-thumb reveal" id="dantas2026integrating">
+      <div class="publication-item-with-thumb reveal" id="dantas2026integrating" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Integrating Simulation and Machine Learning for Autonomous Aerial Combat Agents" loading="lazy" src="img/opt/dantas2026integrating-320.webp" />
         </div>
@@ -841,7 +845,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb reveal" id="nunes2026haltsim">
+      <div class="publication-item-with-thumb reveal" id="nunes2026haltsim" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: HaltSim: Uma Ferramenta de Avaliação para Critérios de Parada em Simulações Estocásticas" loading="lazy" src="img/opt/nunes2026haltsim-320.webp" />
         </div>
@@ -868,7 +872,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb reveal" id="dantas2026offline">
+      <div class="publication-item-with-thumb reveal" id="dantas2026offline" data-projects="c2">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Offline Multimodal Large Language Models for Decision Support in Air Operations" loading="lazy" src="img/opt/dantas2026offline-320.webp" />
         </div>
@@ -894,7 +898,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="dantas2026harbor">
+      <div class="publication-item-with-thumb" id="dantas2026harbor" data-projects="c2">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: HARBOR: Heading Analysis and Reconstruction from Behavioral Observation and Radar" loading="lazy" src="img/opt/dantas2026harbor-320.webp" />
         </div>
@@ -923,7 +927,7 @@
         </div>
       </div>
       <!-- 2025 -->
-      <div class="publication-item-with-thumb" id="dantas2025offline">
+      <div class="publication-item-with-thumb" id="dantas2025offline" data-projects="c2">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Offline Language-Based Support System for Tactical Decision-Making in Air Combat Operations" loading="lazy" src="img/opt/dantas2025offline-320.webp" />
         </div>
@@ -951,7 +955,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="dantas2025asa">
+      <div class="publication-item-with-thumb" id="dantas2025asa" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: ASA: A Simulation Environment for Evaluating Military Operational Scenarios" loading="lazy" src="img/opt/dantas2025asa-320.webp" />
         </div>
@@ -979,7 +983,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="araujo2025analise">
+      <div class="publication-item-with-thumb" id="araujo2025analise" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Análise das Formaturas Operacionais no Combate Aéreo Além do Alcance Visual" loading="lazy" src="img/opt/araujo2025analise-320.webp" />
         </div>
@@ -1060,7 +1064,7 @@
         </div>
       </div>
       <!-- 2024 -->
-      <div class="publication-item-with-thumb" id="dantas2024autonomous">
+      <div class="publication-item-with-thumb" id="dantas2024autonomous" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Autonomous Pop-Up Attack Maneuver Using Imitation Learning" loading="lazy" src="img/opt/dantas2024autonomous-320.webp" />
         </div>
@@ -1089,7 +1093,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="lima2024aprendizado">
+      <div class="publication-item-with-thumb" id="lima2024aprendizado" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Aprendizado de Máquina para Otimização de Resultados em Simulações de Defesa Aeroespacial" loading="lazy" src="img/opt/lima2024aprendizado-320.webp" />
         </div>
@@ -1116,7 +1120,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="dantas2024asapy">
+      <div class="publication-item-with-thumb" id="dantas2024asapy" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="321" alt="Preview of paper: AsaPy: A Python Library for Aerospace Simulation Analysis" loading="lazy" src="img/opt/dantas2024asapy-320.webp" />
         </div>
@@ -1143,7 +1147,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="dantas2024loyal">
+      <div class="publication-item-with-thumb" id="dantas2024loyal" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Loyal Wingman Assessment: Social Navigation for Human-Autonomous Collaboration" loading="lazy" src="img/opt/dantas2024loyal-320.webp" />
         </div>
@@ -1173,7 +1177,7 @@
         </div>
       </div>
       <!-- 2023 -->
-      <div class="publication-item-with-thumb" id="dantas2023real">
+      <div class="publication-item-with-thumb" id="dantas2023real" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Real-Time Surface-to-Air Missile Engagement Zone Prediction" loading="lazy" src="img/opt/dantas2023real-320.webp" />
         </div>
@@ -1201,7 +1205,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="gobi2023ambiente">
+      <div class="publication-item-with-thumb" id="gobi2023ambiente" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Ambiente de Simulação Aeroespacial: Capacidades e Potenciais Benefícios" loading="lazy" src="img/opt/gobi2023ambiente-320.webp" />
         </div>
@@ -1227,7 +1231,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="dantas2023autonomous">
+      <div class="publication-item-with-thumb" id="dantas2023autonomous" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Autonomous Agent for Beyond Visual Range Air Combat: A Deep Reinforcement Learning Approach" loading="lazy" src="img/opt/dantas2023autonomous-320.webp" />
         </div>
@@ -1259,7 +1263,7 @@
         </div>
       </div>
       <!-- 2022 -->
-      <div class="publication-item-with-thumb" id="dantas2022supervised">
+      <div class="publication-item-with-thumb" id="dantas2022supervised" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="324" alt="Preview of paper: Supervised Machine Learning for Effective Missile Launch" loading="lazy" src="img/opt/dantas2022supervised-320.webp" />
         </div>
@@ -1287,7 +1291,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="patrikar2022challenges">
+      <div class="publication-item-with-thumb" id="patrikar2022challenges" data-projects="cmu">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Challenges in Close-Proximity Safe and Seamless Operation of Manned and Unmanned Aircraft" loading="lazy" src="img/opt/patrikar2022challenges-320.webp" />
         </div>
@@ -1343,7 +1347,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="dantas2021weapon">
+      <div class="publication-item-with-thumb" id="dantas2021weapon" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Weapon Engagement Zone Maximum Launch Range Estimation" loading="lazy" src="img/opt/dantas2021weapon-320.webp" />
         </div>
@@ -1372,7 +1376,7 @@
           </div>
         </div>
       </div>
-      <div class="publication-item-with-thumb" id="dantas2021engagement">
+      <div class="publication-item-with-thumb" id="dantas2021engagement" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Preview of paper: Engagement Decision Support for Beyond Visual Range Air Combat" loading="lazy" src="img/opt/dantas2021engagement-320.webp" />
         </div>
@@ -1402,7 +1406,7 @@
         </div>
       </div>
       <!-- 2013 -->
-      <div class="publication-item-with-thumb" id="dantas2013aquisicao">
+      <div class="publication-item-with-thumb" id="dantas2013aquisicao" data-projects="plasma">
         <div class="pub-thumb">
           <img width="320" height="320" alt="ENCITA 2013" loading="lazy" src="img/opt/dantas2013aquisicao-320.webp" />
         </div>
@@ -1428,7 +1432,7 @@
         </div>
       </div>
       <!-- 2012 -->
-      <div class="publication-item-with-thumb" id="dantas2012estudo">
+      <div class="publication-item-with-thumb" id="dantas2012estudo" data-projects="thermionic">
         <div class="pub-thumb">
           <img width="320" height="320" alt="ENCITA 2012" loading="lazy" src="img/opt/dantas2012estudo-320.webp" />
         </div>
@@ -1457,7 +1461,7 @@
     <section class="publications-section" data-kind="thesis">
       <h2 class="section-title">Theses</h2>
       <!-- 2025 -->
-      <div class="publication-item-with-thumb reveal" id="dantas2025simulation">
+      <div class="publication-item-with-thumb reveal" id="dantas2025simulation" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="PhD thesis" loading="lazy" src="img/opt/dantas2025simulation-320.webp" />
         </div>
@@ -1513,7 +1517,7 @@
         </div>
       </div>
       <!-- 2015 -->
-      <div class="publication-item-with-thumb reveal" id="dantas2015hexacoptero">
+      <div class="publication-item-with-thumb reveal" id="dantas2015hexacoptero" data-projects="itacopter">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Hexacopter thesis" loading="lazy" src="img/opt/dantas2015hexacoptero-320.webp" />
         </div>
@@ -1542,7 +1546,7 @@
     <section class="publications-section" data-kind="preprint">
       <h2 class="section-title">Pre-Prints</h2>
       <!-- 2023 -->
-      <div class="publication-item-with-thumb reveal" id="costa2023analysis">
+      <div class="publication-item-with-thumb reveal" id="costa2023analysis" data-projects="asa">
         <div class="pub-thumb">
           <img width="320" height="320" alt="Pre-print paper" loading="lazy" src="img/opt/costa2023analysis-320.webp" />
         </div>
@@ -1584,6 +1588,7 @@
           <a href="https://lattes.cnpq.br/3402961044482021" rel="me" aria-label="Lattes CV" title="Lattes CV"><i class="ai ai-lattes"></i></a>
       </div>
       <p class="copyright">© Joao P. A. Dantas 2026–present</p>
+      <script>(function(){var b=document.getElementById('theme-toggle');if(!b)return;function sync(){var d=document.documentElement.getAttribute('data-theme')==='dark';b.setAttribute('aria-pressed',d?'true':'false');b.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');b.setAttribute('title',d?'Switch to light mode':'Switch to dark mode');}sync();b.addEventListener('click',function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}sync();});})();</script>
   </footer>
   <!-- BibTeX Modal -->
   <div class="modal" id="bibtex-modal">
@@ -1717,33 +1722,100 @@
       if (el) el.style.display = el.style.display === 'block' ? 'none' : 'block';
     }
 
+    let activeKind = 'all';
+    let activeProject = new URLSearchParams(window.location.search).get('project') || '';
+
+    function applyFilters() {
+      const input = document.getElementById('pubSearch');
+      const filter = input ? input.value.toLowerCase().trim() : '';
+      const banner = document.getElementById('project-filter-banner');
+      const labels = banner ? JSON.parse(banner.dataset.projectLabels || '{}') : {};
+      if (activeProject && !labels[activeProject]) activeProject = '';
+
+      let totalMatches = 0;
+      const kindCounts = { all: 0 };
+
+      document.querySelectorAll('.publications-section[data-kind]').forEach(section => {
+        const kind = section.dataset.kind;
+        let sectionVisible = 0;
+        let sectionMatchingProjectAndSearch = 0;
+
+        section.querySelectorAll('.publication-item-with-thumb').forEach(item => {
+          const title = item.querySelector('.pub-title').innerText.toLowerCase();
+          const authors = item.querySelector('.pub-authors').innerText.toLowerCase();
+          const venue = item.querySelector('.pub-venue').innerText.toLowerCase();
+          const matchesSearch = !filter || title.indexOf(filter) > -1 || authors.indexOf(filter) > -1 || venue.indexOf(filter) > -1;
+          const projects = (item.dataset.projects || '').split(/\s+/).filter(Boolean);
+          const matchesProject = !activeProject || projects.includes(activeProject);
+          const matches = matchesSearch && matchesProject;
+
+          if (matches) {
+            sectionMatchingProjectAndSearch++;
+            kindCounts.all++;
+          }
+          const show = matches && (activeKind === 'all' || activeKind === kind);
+          item.style.display = show ? 'flex' : 'none';
+          if (show) {
+            item.classList.add('active');
+            sectionVisible++;
+          }
+        });
+
+        kindCounts[kind] = sectionMatchingProjectAndSearch;
+        section.style.display = sectionVisible > 0 ? '' : 'none';
+        totalMatches += sectionVisible;
+      });
+
+      document.querySelectorAll('.pub-filter').forEach(b => {
+        const m = (b.getAttribute('onclick') || '').match(/filterKind\('([^']+)'/);
+        if (m) {
+          const cnt = b.querySelector('.pub-filter-count');
+          if (cnt && kindCounts[m[1]] !== undefined) cnt.textContent = kindCounts[m[1]];
+        }
+      });
+
+      if (banner) {
+        if (activeProject) {
+          const label = labels[activeProject];
+          const word = kindCounts.all === 1 ? 'publication' : 'publications';
+          banner.innerHTML =
+            '<span>Showing <strong>' + kindCounts.all + '</strong> ' + word + ' for <strong>' +
+            label.replace(/</g, '&lt;') + '</strong></span>' +
+            '<button type="button" class="project-filter-clear" onclick="clearProjectFilter()">× Show all</button>';
+          banner.style.display = 'flex';
+        } else {
+          banner.style.display = 'none';
+          banner.innerHTML = '';
+        }
+      }
+    }
+
+    function clearProjectFilter() {
+      activeProject = '';
+      if (window.history && window.history.replaceState) {
+        const url = new URL(window.location.href);
+        url.searchParams.delete('project');
+        window.history.replaceState({}, '', url.pathname + url.search + url.hash);
+      }
+      applyFilters();
+    }
+
     // Show only one publication type (journal, conference, thesis, preprint) or all of them.
     function filterKind(kind, button) {
-      document.querySelectorAll('.publications-section[data-kind]').forEach(section => {
-        section.style.display = (kind === 'all' || section.dataset.kind === kind) ? '' : 'none';
-      });
+      activeKind = kind;
       document.querySelectorAll('.pub-filter').forEach(b => {
         b.classList.toggle('active', b === button);
         b.setAttribute('aria-pressed', b === button ? 'true' : 'false');
       });
+      applyFilters();
     }
 
     function filterPublications() {
-      const input = document.getElementById('pubSearch');
-      const filter = input.value.toLowerCase();
-      const items = document.querySelectorAll('.publication-item-with-thumb');
+      applyFilters();
+    }
 
-      items.forEach(item => {
-        const title = item.querySelector('.pub-title').innerText.toLowerCase();
-        const authors = item.querySelector('.pub-authors').innerText.toLowerCase();
-        const venue = item.querySelector('.pub-venue').innerText.toLowerCase();
-
-        if (title.indexOf(filter) > -1 || authors.indexOf(filter) > -1 || venue.indexOf(filter) > -1) {
-          item.style.display = "flex";
-        } else {
-          item.style.display = "none";
-        }
-      });
+    if (activeProject) {
+      applyFilters();
     }
   </script>
 </body>
