@@ -5,6 +5,12 @@
       "title": "Honors & Recognitions",
       "items": [
         {
+          "date": "December 2026",
+          "icon": "fa-medal",
+          "text": "**4th place** in the **Simulation Challenge** at the [IEEE Winter Simulation Conference 2026](https://meetings.informs.org/wordpress/wsc2026/) ($500).",
+          "results": "https://meetings.informs.org/wordpress/wsc2026/simulation-challenge/"
+        },
+        {
           "date": "November 2026",
           "icon": "fa-trophy",
           "color": "gold",

@@ -477,6 +477,10 @@
               "url": "https://informs-sim.org/wsc24papers/doc103.pdf"
             },
             {
+              "type": "researchgate",
+              "url": "https://www.researchgate.net/publication/419113563_Autonomous_Pop-Up_Attack_Maneuver_Using_Imitation_Learning"
+            },
+            {
               "type": "github",
               "url": "https://github.com/jpadantas/pop-up_attack"
             }
