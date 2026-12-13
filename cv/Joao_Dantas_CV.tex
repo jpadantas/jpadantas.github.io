@@ -22,7 +22,7 @@
 
 \documentclass{resume} % Use the custom resume.cls style
 
-\usepackage[letterpaper,portrait,left=0.56in,top=0.42in,right=0.56in,bottom=0.48in,footskip=13pt]{geometry} % Document margins
+\usepackage[letterpaper,portrait,left=0.56in,top=0.40in,right=0.56in,bottom=0.45in,footskip=12pt]{geometry} % Document margins
 \usepackage{xcolor}
 \definecolor{awardgold}{HTML}{9A6F14}
 \usepackage{fancyhdr}
@@ -54,7 +54,7 @@
 \makeatother
 \newcommand\pubgroup[1]{\par\needlines{7\baselineskip}\vspace{0.2em}\noindent{\small\textbf{#1}}\par}
 \let\oldthebibliography\thebibliography
-\renewcommand{\thebibliography}[1]{\oldthebibliography{#1}\setlength{\parskip}{0pt}\setlength{\itemsep}{3pt}}
+\renewcommand{\thebibliography}[1]{\oldthebibliography{#1}\setlength{\parskip}{0pt}\setlength{\itemsep}{2pt}}
 
 % Discrete icon-based tags for Certificate/Results/GitHub/Publication links
 % Allow slightly looser lines instead of text running past the right margin
@@ -79,7 +79,7 @@
 
 %---------------------------------------------------------------------------------------
 \name{Joao P. A. Dantas} % Your name
-\subtitle{Research Engineer -- Institute for Advanced Studies (IEAv), Brazilian Air Force}
+\subtitle{Research Engineer -- Brazilian Air Force}
 
 % Two balanced contact lines (1st prints first, 2nd prints second when two \address calls are given)
 \address{\href{mailto:jpdantas@ita.br}{\faEnvelope\, jpdantas@ita.br}\hspace{1.4em}\href{https://wa.me/5512991335303}{\faPhoneSquare*\, +55 12 99133 5303}\hspace{1.4em}\href{https://www.joaopadantas.com/}{\faGlobeAmericas\, joaopadantas.com}}
@@ -124,6 +124,10 @@ Cum. GPA: 8.7 / 10.0
 %----------------------------------------------------------------------------------------
 
 \begin{rSection}{Professional Experience}
+
+\begin{rSubsection}{\href{https://www.ita.br/}{Aeronautics Institute of Technology (ITA)}}{Dec 2026 -- Present}{Permanent Faculty Member, \href{https://www.cte.ita.br/}{PG-CTE} (Technology Management)}{São José dos Campos, Brazil}
+    \item Graduate teaching, research, and M.Sc./Ph.D. advising in defense modeling, simulation, and artificial intelligence.
+\end{rSubsection}
 
 \begin{rSubsection}{\href{https://ieav.dcta.mil.br/}{Institute for Advanced Studies (IEAv)}}{Jan 2016 -- Present}{Research Engineer}{São José dos Campos, Brazil}
     \item Research on military \textbf{Modeling \& Simulation}, \textbf{Machine Learning}, and data science for decision support systems, building simulation environments and analytical tools for complex aerospace scenarios.
