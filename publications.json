@@ -22,6 +22,10 @@
             {
               "type": "publisher",
               "url": "https://doi.org/10.1109/ACCESS.2026.3744986"
+            },
+            {
+              "type": "github",
+              "url": "https://github.com/a-nunes/stopping-criteria-simulation-survey"
             }
           ],
           "projects": [
@@ -572,6 +576,10 @@
             {
               "type": "researchgate",
               "url": "https://www.researchgate.net/publication/383697123_Aprendizado_de_Maquina_para_a_Otimizacao_da_Obtencao_de_Resultados_em_Simulacoes_de_Defesa_Aeroespacial"
+            },
+            {
+              "type": "github",
+              "url": "https://github.com/lucasll37/scientific-article-navigation-fighter-plane"
             }
           ],
           "projects": [
@@ -595,6 +603,10 @@
             {
               "type": "arxiv",
               "url": "https://arxiv.org/abs/2310.00001"
+            },
+            {
+              "type": "github",
+              "url": "https://github.com/ASA-Simulation/asapy"
             }
           ],
           "projects": [
