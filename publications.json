@@ -418,6 +418,10 @@
           "thumbnail_alt": "Preview of paper: Offline Language-Based Support System for Tactical Decision-Making in Air Combat Operations",
           "links": [
             {
+              "type": "publisher",
+              "url": "https://neurips.cc/virtual/2025/loc/san-diego/131923"
+            },
+            {
               "type": "github",
               "url": "https://github.com/jpadantas/mate"
             },
