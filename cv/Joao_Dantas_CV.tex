@@ -22,7 +22,7 @@
 
 \documentclass{resume} % Use the custom resume.cls style
 
-\usepackage[letterpaper,portrait,left=0.56in,top=0.40in,right=0.56in,bottom=0.45in,footskip=12pt]{geometry} % Document margins
+\usepackage[letterpaper,portrait,left=0.55in,top=0.39in,right=0.55in,bottom=0.42in,footskip=12pt]{geometry} % Document margins
 \usepackage{xcolor}
 \definecolor{awardgold}{HTML}{9A6F14}
 \usepackage{fancyhdr}
@@ -54,7 +54,7 @@
 \makeatother
 \newcommand\pubgroup[1]{\par\needlines{7\baselineskip}\vspace{0.2em}\noindent{\small\textbf{#1}}\par}
 \let\oldthebibliography\thebibliography
-\renewcommand{\thebibliography}[1]{\oldthebibliography{#1}\setlength{\parskip}{0pt}\setlength{\itemsep}{2pt}}
+\renewcommand{\thebibliography}[1]{\oldthebibliography{#1}\setlength{\parskip}{0pt}\setlength{\itemsep}{1pt}}
 
 % Discrete icon-based tags for Certificate/Results/GitHub/Publication links
 % Allow slightly looser lines instead of text running past the right margin
@@ -251,7 +251,8 @@ Toolkits & NumPy $\diamond$ Pandas $\diamond$ Matplotlib $\diamond$ Scikit-Learn
 
 \begin{rSection}{Supervision}
 \footnotesize
-\begin{enumerate}
+\begin{enumerate}[itemsep=1pt,topsep=2pt]
+    \item \textbf{Rômulo Morais Lima}. Sistema de detecção automática de viatura blindada por meio do SARP Categoria 1. 2026. Professional M.Sc. Thesis (Military Sciences) --- Escola de Aperfeiçoamento de Oficiais (EsAO). (\textit{Co-supervisor, ongoing}).
     \item \textbf{Artur Ligieri Nunes}. Stop Criteria in Defense Simulations: Comparative Analysis and Statistical Approach Proposal. 2025. M.Sc. Thesis (Electronic and Computer Engineering) --- Aeronautics Institute of Technology. (\textit{Co-supervisor, ongoing}).
     \item \textbf{Lucas Silva Lima}. Proposta de Algoritmo Distribuído para Enxame de Drones Defensivos de Pequeno Porte Baseado em Inteligência Artificial. 2026. M.Sc. Thesis (Electronic and Computer Engineering) --- Aeronautics Institute of Technology. (\textit{Co-supervisor, completed}).
     \item \textbf{Lucas Silva Lima}. Proposta de Algoritmo Distribuído para Enxame de Drones Defensivos de Pequeno Porte Baseado em Planejamento. 2025. B.Sc. Project (Computer Engineering) --- Aeronautics Institute of Technology. (\textit{Co-supervisor, completed}).

@@ -131,7 +131,7 @@
    \itemsep -0.5em \vspace{-0.5em} % Compress items in list together for aesthetics
   }{
   \end{list}
-  \vspace{0.25em} % Some space after the list of bullet points
+  \vspace{0.15em} % Some space after the list of bullet points
 }
 %I removed $\cdot$ in  \begin{list}{}{\leftmargin=0em} $
 
