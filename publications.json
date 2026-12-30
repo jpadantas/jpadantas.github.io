@@ -327,6 +327,21 @@
       "kind": "conference",
       "items": [
         {
+          "id": "lima2026extending",
+          "venue": "Winter Simulation Conference (WSC), Extended Abstract, 2026",
+          "thumbnail": "img/lima2026extending.png",
+          "thumbnail_alt": "Preview of paper: Extending a Distributed Mixed Reality Simulation Framework via Soft-Coupled Integration of Agent-Based Behavior Models",
+          "links": [
+            {
+              "type": "slides",
+              "url": "files/lima2026extending_slides.pdf"
+            }
+          ],
+          "projects": [
+            "asa"
+          ]
+        },
+        {
           "id": "dantas2026integrating",
           "venue": "Best M.Sc. Dissertation and Ph.D. Thesis Contest in Robotics (CTDR), Brazilian Robotics Symposium (SBR), 2026",
           "thumbnail": "img/dantas2026integrating.png",

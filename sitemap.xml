@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://www.joaopadantas.com/publications.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.90</priority>
   </url>
   <url>
@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://www.joaopadantas.com/research.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
@@ -113,6 +113,11 @@
   <url>
     <loc>https://www.joaopadantas.com/publications/dantas2017teoria/</loc>
     <lastmod>2026-10-16</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.joaopadantas.com/publications/lima2026extending/</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
